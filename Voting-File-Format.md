@@ -1,4 +1,4 @@
-To create a list of votes you can use a markdown like file format. The file must start with a title for the voting and the date the voting takes place. Start that line with a \#. For example
+To create a list of votes you can use a markdown like file format. The file must start with a title for the voting and the date (in the format DD.MM.YYYY) the voting takes place. Start that line with a \#. For example
 
 `# StuRa 09.05.17: 09.05.2017`
 
